@@ -28,7 +28,10 @@ with subprocess.Popen(cmd_tuple,
         if "bbbb" in out:
             print("bbbb in out: killing the process.")
             proc.kill()
-                  
+
+print(proc)
+for att in dir(proc):
+    print(att)
 print(f"END of {this_file}")
     
 

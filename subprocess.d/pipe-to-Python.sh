@@ -16,11 +16,11 @@ else
 fi
 
 ls xy
-for letter in aaaa bbbb cccc dddd  
+for word in aaaa bbbb cccc dddd  
 do
-    echo "letter:$letter"
-    ls $letter
-    echo "$letter" >&2
+    echo "word:$word"
+    ls $word
+    echo "$word.error" >&2
     sleep 2
 done
 echo "END $this_filepath"
