@@ -18,7 +18,7 @@ fi
 ls xy
 for word in aaaa bbbb cccc dddd  
 do
-    echo "word:$word"
+    echo "$word"
     ls $word
     echo "$word.error" >&2
     sleep 2

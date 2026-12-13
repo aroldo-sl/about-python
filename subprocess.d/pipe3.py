@@ -14,15 +14,9 @@ def stream(cmd = "ls"):
                        stderr = PIPE,
                        env = None,
                              )
-    messages = zip_longest(proc.stdout, proc.stderr)
+    messages = zip_longest(proc.stdout, proc.stderr, fillvalue = "")
     for out, err in messages:
-        if out is None:
-            out = ""
-        out = out.strip()
-        if err is  None:
-            err = ""
-        err = err.strip()
-        yield (out, err)
+        yield (out.strip(), err.strip())
 
     
 
