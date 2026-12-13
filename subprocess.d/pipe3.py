@@ -16,8 +16,9 @@ def stream(cmd = "ls"):
                              )
     messages = zip_longest(proc.stdout, proc.stderr, fillvalue = "")
     for out, err in messages:
-        yield (out.strip(), err.strip())
-
+        out = out.strip()
+        err = err.strip()
+        yield (out, err)
     
 
 
